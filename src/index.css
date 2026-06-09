@@ -1,0 +1,9 @@
+/* Tailwind v4 — Enable all layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom background gradient */
+.bg-gradient {
+  background: linear-gradient(135deg, #ff9ad5, #7b6cff);
+}

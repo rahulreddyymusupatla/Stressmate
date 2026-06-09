@@ -1,0 +1,19 @@
+/* Background Gradient for Auth Page */
+.gradient-hero {
+  background: linear-gradient(to bottom right, #d8b4fe, #818cf8);
+}
+
+/* Brain icon background */
+.gradient-primary {
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+}
+
+/* Card outer glow */
+.shadow-glow {
+  box-shadow: 0 0 30px rgba(124, 58, 237, 0.4);
+}
+
+/* Soft card shadow */
+.shadow-soft {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}

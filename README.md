@@ -1,2 +1,2 @@
-# Stressmate
-AI-powered stress management and wellness platform
+# StressMate
+StressMate - A stress management and wellness application.
